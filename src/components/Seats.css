@@ -1,0 +1,37 @@
+
+
+.seats-container {
+    display: grid;
+    grid-template-columns: repeat(5, 100px); 
+    gap: 20px;
+    justify-content: center;
+    margin-top: 50px;
+  }
+  
+  .seat {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .seat:hover {
+    transform: scale(1.1); 
+  }
+  
+  .available {
+    background-color: #4CAF50; 
+    color: white;
+  }
+  
+  .booked {
+    background-color: #E74C3C; 
+    color: white;
+  }
+  
